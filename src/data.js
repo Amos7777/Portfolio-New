@@ -16,7 +16,7 @@ export const endpoints = {
   "/skills": {
     backend: ["Java", "Spring Boot", "Spring Security", "Maven"],
     fullStack: ["MongoDB", "Express", "React", "Node.js"],
-    tools: ["IntelliJ IDEA"],
+    tools: ["IntelliJ IDEA" , "VS code"],
   },
   "/experience": [
     { role: "Implementation Engineer", at: "Wizergos" },
